@@ -48,4 +48,4 @@ def test_no_private_paths_in_published_files():
             t = p.read_text(encoding="utf-8")
             if p.name == "test_dataset.py":
                 continue
-            assert "C:\\Users" not in t, p
+            assert "C:" + "\\Users" not in t, p
