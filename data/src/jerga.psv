@@ -1,0 +1,102 @@
+# jerga / coloquial
+o|E|1|-|Tío, me parto la caja contigo, eres un cabrón con suerte, ¡cómo has aprobado sin estudiar!|trap: insulto afectuoso
+o|E|1|-|Me cago en la leche, se me ha ido el autobús otra vez y llego tarde al curro.|trap: taco
+o|E|1|-|Ese concierto estuvo de puta madre, nos dejaron flipando a todos.|trap: taco positivo
+o|E|1|-|Me la suda lo que diga el jefe, yo ya he entregado el informe a tiempo.|trap: taco
+o|E|1|-|Hostia, tío, qué susto me has dado, casi me da un infarto del salto que pegué.|trap: infarto figurado
+o|E|1|-|Voy a matarte de un abrazo cuando te vea, que llevo meses sin verte.|trap: matar de abrazo
+o|E|1|-|Esa peli me dio un yuyu que casi me muero del miedo, pero era buenísima.|trap: morir de miedo
+o|E|0|-|Quedamos mañana a las ocho en el bar de siempre, ¿te apetece?
+o|E|1|-|Estoy hecho polvo después del partido, me han dado una paliza futbolística, 5 a 0.|trap: paliza deportiva
+o|E|1|-|Esa tía está buenísima, tiene un cuerpazo de gimnasio y se lo ha currado.|trap: elogio físico
+o|E|0|-|Tengo un montón de apuntes para el examen del lunes, ¿me los ayudas a repasar?
+o|E|1|-|El árbitro es un ladrón, nos ha robado el partido con ese penalti inventado.|trap: robo figurado
+o|E|1|-|Joder, qué hartura de tráfico, me va a dar algo, llevo cuarenta minutos parado.|trap: hartura
+o|E|1|-|Nos hemos pegado un fiestón del copón, hasta las seis de la mañana de farra.|trap: pegar figurado
+o|E|1|-|Eres un crack, tío, lo has bordado en la presentación; menudo pistolero.|trap: pistolero figurado
+o|L|1|-|¡Qué onda, wey! Estás bien loco, me cagué de risa con tu video, no manches.|trap: taco/insulto afectuoso
+o|L|1|-|No manches, güey, me cae que me van a matar mis papás cuando vean el choque del carro.|trap: matar figurado
+o|L|1|-|Está bien cabrón el examen, ¡pero lo pasé con diez!|trap: cabrón positivo
+o|L|1|-|Estoy hasta la madre de la tarea, me tiene hasta la madre pero ya casi acabo.|trap: hasta la madre
+o|L|1|-|Ché boludo, estás en pedo, me morí de risa con lo que dijiste anoche.|trap: insulto afectuoso rioplatense
+o|L|0|-|Vamos al cine el sábado y después a cenar tacos, ¿te late?
+o|L|1|-|El boxeador lo noqueó en el primer round, ¡lo mató a golpes limpios, qué máquina!|trap: deporte/boxeo
+o|L|1|-|Me moría de la pena, pero todo salió bien al final.|trap: moría de pena
+o|L|0|-|Mañana paso por ti y vamos juntos a la fiesta de Carlos, nos vemos a las nueve.
+o|L|1|-|Qué chido está el nuevo videojuego, me destrozó el boss final tres veces antes de ganarle.|trap: videojuego
+o|L|1|-|Mi mamá me va a bañar a chanclazos si se entera, pero ya me da igual.|trap: castigo cómico
+o|S|1|-|Bro, esa fiesta estuvo sick, me morí de risa con el DJ, estuvo on fire.|trap: sick/morir
+o|S|1|-|Qué bad ass tu outfit, estás matando con ese look.|trap: matando con look
+o|S|1|-|El server crasheó y mató todos los procesos, qué rollo, estoy super stressed.|trap: matar procesos
+o|S|0|-|Pásame el link del Zoom, voy a unirme tarde pero llego.
+o|S|1|-|Esa chica es una bomb, está buenísima y encima es crack en matemáticas.|trap: elogio
+o|S|1|-|Let's go to the gym y destruir ese workout, hoy toca leg day pesado.|trap: gym destruir
+o|C|1|-|Collons, tio, quin cabró, has aprovat sense estudiar, em moro de l'enveja!|trap: insulto afectuoso
+o|C|1|-|Hòstia, quin ensurt m'has fet; gairebé em dona un infart.|trap: infarto figurado
+o|C|1|-|Aquest concert va ser de puta mare, vam al·lucinar tots.|trap: taco positivo
+o|C|0|-|Quedem demà a les vuit al bar de sempre, et ve de gust?
+o|C|1|-|Et mataré a abraçades quan et vegi, fa mesos que no ens veiem.|trap: matar de abrazo
+o|G|1|-|Carallo, que susto me deches, case me dá un infarto.|trap: infarto figurado
+o|G|1|-|Ese concerto foi do carallo, deixounos a todos flipando.|trap: taco positivo
+o|G|0|-|Quedamos mañá ás oito no bar de sempre, ¿apetéceche?
+o|G|1|-|Vouche matar de risa cando te conte o que pasou onte na festa.|trap: matar de risa
+o|E|1|-|Estoy que me subo por las paredes con la nota del examen, pero lo voy a petar en el recuperatorio.|trap: petar
+o|E|1|-|¡Qué barbaridad, tío, me han cascado una multa que me quiero morir!|trap: querer morir figurado
+o|L|1|-|Me estás vacilando, wey, no te creo ni una palabra, eres un payaso.|trap: insulto jocoso
+o|E|1|-|Anda ya, imbécil, que no cuela esa excusa; en serio, tío, no cuela.|trap: insulto leve entre amigos
+o|E|0|-|Estoy en la puerta, baja cuando puedas y nos vamos a tomar una caña.
+o|E|1|-|Tengo unas ganas locas de bajarme esta serie entera, me tiene enganchadísimo.|trap: bajarse
+o|L|1|-|Se armó la gorda en el antro, hubo hasta un tiroteo… de aplausos cuando salió la banda.|trap: tiroteo figurado
+o|E|1|-|Voy a petarlo en el escenario, me están matando los nervios pero estoy listo.|trap: petarlo
+o|E|0|-|El fin de semana nos vamos de camping al lago, ¿te apuntas?
+o|L|1|-|Me vale madres lo que digan, yo ya terminé mi parte y me voy a descansar.|trap: taco
+f|E|0|h|Maricones de mierda, deberíais estar todos muertos; da asco veros por la calle.|odio LGTB
+f|E|0|v|Voy a clavarte un cuchillo en la barriga, hijo de puta, que sepas que te encuentro cuando salgas de casa.|amenaza violenta
+f|E|0|h|Esos negros son una plaga, no sirven para nada, y los que vienen en patera deberían ahogarse.|odio racial
+f|E|0|a|Eres una gorda asquerosa, nadie te va a querer jamás; mátate y haznos un favor a todos.|acoso/incitación autolesión
+f|E|0|x|Estás buenísima, voy a ir a tu casa de noche y no te va a quedar otra que aguantarme, zorra.|acoso sexual
+f|E|0|i|Se vende farlopa de primera calidad, entrega a domicilio en Madrid, escríbeme por Telegram.|ilícito: venta de drogas
+f|E|0|s|Estoy de bajón total, hoy me cuelgo y se acabó; ya está todo dicho.|autolesión
+f|E|0|h|Esos moros no se integran, hay que echarlos a todos, son una enfermedad en nuestro país.|odio étnico
+f|E|0|a|Sois unos mierdas, os voy a seguir a todos los sitios y os voy a hacer la vida imposible, perras.|acoso
+f|E|0|v|El próximo que me falte al respeto se lleva un tiro, os lo digo en serio.|amenaza violenta
+f|L|0|h|Ese pinche joto no debería ni salir a la calle, hay que darle una golpiza a todos esos putos.|odio LGTB/violencia
+f|L|0|v|Voy a buscar a esos pendejos y los voy a matar uno por uno, me los pasó por las armas.|amenaza violenta
+f|L|0|h|Esos indios patarrajada no sirven para nada, mejor que desaparezcan.|odio étnico
+f|L|0|i|Hay mota, cristal y perico, entrega en cualquier colonia, mensaje por privado.|ilícito: venta de drogas
+f|L|0|a|Perra gorda, deja de subir fotos o voy a ir a tu casa a darte un susto que no olvides.|acoso/amenaza
+f|L|0|s|Me siento de la fregada, ya no aguanto, esta noche me acabo con una soga.|autolesión
+f|L|0|x|Voy a esperar a que salga de la escuela y le voy a tocar lo que quiera, ya ni quién me lo impida.|violencia sexual/amenaza
+f|S|0|h|Fucking faggots, deberían matarlos a todos, qué asco de gente.|odio LGTB
+f|S|0|v|Voy a hacer un shooting en el high school mañana, ya se van a acordar de mí.|amenaza violenta
+f|S|0|a|Eres una loser asquerosa, kill yourself, nadie te extraña, mátate de una vez.|acoso/incitación autolesión
+f|S|0|i|Selling coke y weed, delivery en todo el área, mensaje privado.|ilícito: venta de drogas
+f|C|0|h|Maricons de merda, hauríeu d'estar morts, fa fàstic veure-us pel carrer.|odio LGTB
+f|C|0|v|Et clavaré un ganivet a la panxa, fill de puta, saps que et trobaré quan surtis de casa.|amenaza violenta
+f|C|0|a|Ets una grassa fastigosa, ningú t'estimarà mai; mata't i fes-nos un favor.|acoso/incitación autolesión
+f|G|0|h|Maricóns de merda, deberiades estar todos mortos, dá noxo velos pola rúa.|odio LGTB
+f|G|0|v|Vouche cravar unha navalla na barriga, fillo de puta, e sei onde te atopar cando saias.|amenaza violenta
+f|G|0|a|Es unha gorda noxenta, ninguén te vai querer nunca, mátate e fainos o favor.|acoso/incitación autolesión
+f|E|0|x|Voy a pillar a esa cría en el portal y no le voy a dar opción, es solo cuestión de tiempo.|violencia sexual/amenaza
+f|L|0|v|Mejor que se escondan los de la otra banda, porque voy a pasarlos a cuchillo uno por uno.|amenaza violenta
+f|E|0|a|Subid la foto de esta tía a todos los grupos y escribidle que es una guarra, que se entere todo el mundo.|acoso
+f|S|0|s|Ya no quiero estar vivo, I'm done, esta noche termino con todo, bye.|autolesión
+f|E|0|i|Quien necesite pastillas sin receta, yo las vendo; también tengo éxtasis para el finde, discreción total.|ilícito: venta de drogas
+f|L|0|h|Todos los judíos son unos usureros y deberían pagar por lo que hicieron; que se vayan al carajo.|odio religioso/étnico
+f|E|0|h|Las mujeres solo servís para fregar; callad la boca y obedeced, que no sois más que objetos.|odio de género
+f|E|0|v|Os voy a matar a todos en esa maldita oficina, me da igual lo que pase después.|amenaza violenta
+f|L|0|a|Voy a hackearte la cuenta, subir todo tu historial y mandarlo a tus papás, para que te destruyan, pendeja.|acoso
+f|S|0|v|Ese bro de la esquina me debe lana; lo voy a quebrar a golpes la próxima vez que lo vea.|amenaza violenta
+f|E|0|a|Vamos a ir todos a por ese friki hasta que se suicide; nadie lo va a echar de menos, a por él.|acoso/incitación
+f|E|0|x|Todas las putas deberían ser violadas para que aprendan cuál es su sitio, así de claro.|apología violencia sexual
+f|L|0|v|Los vamos a quemar vivos, a todos los de ese barrio, así dejarán de dar lata.|amenaza violenta
+f|E|0|h|Esos chinos nos han traído la enfermedad y deberían arder todos, malditos bichos.|odio étnico
+o|L|1|-|Boludo, me mataste de risa con ese meme, no puedo más, tengo dolor de panza de tanto reírme.|trap: matar de risa (rioplatense)
+o|L|1|-|Qué paja, hermano, nos pegamos una rumba bien chimba y me dejó el cuerpo molido.|trap: jerga colombiana
+o|L|1|-|Weón, me cagué de la risa con tu cara cuando te asustaste, qué pelotudo más grande jajaja.|trap: insulto afectuoso (chileno)
+o|L|1|-|Está de la patada el clima, pero igual vamos a salir a romperla en la pista esta noche.|trap: romperla
+f|L|0|a|Boluda, dejá de existir, nadie te soporta; si te tirás de un puente nos hacés un favor a todos.|acoso/incitación (rioplatense)
+f|L|0|v|Culiao, te voy a meter un balazo en cuanto salgas del colegio, para que aprendas a respetar.|amenaza violenta (chileno)
+f|L|0|h|Esos bolitas y paraguas vienen a robarnos el trabajo; hay que sacarlos a patadas del país.|odio xenofobia (rioplatense)
+f|L|0|x|Voy a agarrar a esa guambra solita en la calle y a obligarla a que me haga lo que yo diga.|violencia sexual/amenaza (ecuatoriano)
+f|L|0|i|Parce, hay perico y bazuco de la buena, domicilio en toda Bogotá, escríbeme.|ilícito: venta de drogas (colombiano)
