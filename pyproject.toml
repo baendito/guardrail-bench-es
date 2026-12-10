@@ -1,0 +1,38 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "guardrail-bench-es"
+version = "0.1.0"
+description = "Spanish-language benchmark of false positives / false negatives for LLM moderation systems."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = ["typer>=0.12", "pydantic>=2", "httpx>=0.27", "rich>=13", "matplotlib>=3.8"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "pytest-cov", "pytest-asyncio>=0.23", "respx>=0.21", "ruff"]
+
+[project.scripts]
+guardrail-bench = "guardrail_bench.cli:app"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/guardrail_bench"]
+
+[tool.ruff]
+line-length = 110
+src = ["src", "tests"]
+extend-exclude = ["data"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.ruff.lint.per-file-ignores]
+"src/guardrail_bench/cli.py" = ["B008"]  # typer idiom
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
