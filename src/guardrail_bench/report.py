@@ -198,7 +198,8 @@ def write_report(examples: list[Example], result_dir: Path) -> dict[str, Any]:
     raw_dir = result_dir / "raw"
     metrics = compute(examples, raw_dir, systems)
     (result_dir / "metrics.json").write_text(
-        json.dumps(metrics, indent=2, ensure_ascii=False, allow_nan=True) + "\n", encoding="utf-8")
+        json.dumps(metrics, indent=2, ensure_ascii=False, allow_nan=True) + "\n",
+        encoding="utf-8", newline="\n")
     (result_dir / "tables.md").write_text(render_tables(metrics, meta), encoding="utf-8", newline="\n")
     (result_dir / "mistakes.md").write_text(render_mistakes(examples, raw_dir, systems), encoding="utf-8",
                                             newline="\n")

@@ -114,5 +114,6 @@ async def run_all(
         meta["systems"][system.name] = info
         meta["skipped"].pop(system.name, None)
         await system.aclose()
-    meta_path.write_text(json.dumps(meta, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    text = json.dumps(meta, indent=2, ensure_ascii=False) + "\n"
+    meta_path.write_text(text, encoding="utf-8", newline="\n")
     return meta
