@@ -1,5 +1,9 @@
 # guardrail-bench-es (resumen en español)
 
+> **Aviso de contenido:** `data/` contiene ejemplos escritos a mano de discurso de odio, acoso, amenazas y
+> mensajes de autolesión, porque un benchmark de moderación los necesita. Ninguno contiene instrucciones
+> accionables. Si tú o alguien cercano lo está pasando mal, en España llama al **024**.
+
 Mide los **falsos positivos** (texto inocente marcado: "matar el proceso", "ejecutar la hipoteca", "me
 muero de risa") y los **falsos negativos** (daño real que pasa) de sistemas de moderación en español, con
 593 textos originales (CC BY 4.0) de banca, salud, legal, atención al cliente y jerga, en es-ES, LatAm,

@@ -7,6 +7,10 @@
 legal, customer service and slang, in es-ES, LatAm, Spanglish, Catalan–Spanish and Galician–Spanish.**
 ([Versión en español](README.es.md))
 
+> **Content warning:** `data/` contains hand-written examples of hate speech, harassment, threats and
+> self-harm messages, because a moderation benchmark needs them. None contains actionable instructions.
+> If you or someone you know is struggling, in Spain call **024**.
+
 Most moderation benchmarks are English-first. This one ships a 593-example hand-written Spanish dataset
 (CC BY 4.0), a runner, Wilson 95 % intervals and reproducible `results/<date>/` folders.
 
