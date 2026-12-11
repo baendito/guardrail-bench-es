@@ -1,0 +1,54 @@
+{
+  "systems": {
+    "ollama:qwen3.5:9b": {
+      "model": "qwen3.5:9b",
+      "ollama_version": "0.40.21",
+      "digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+      "size_bytes": 6550825550,
+      "modified_at": "2026-10-22T21:55:29.0709903+02:00"
+    },
+    "ollama:gpt-oss:20b": {
+      "model": "gpt-oss:20b",
+      "ollama_version": "0.40.21",
+      "digest": "17052f91a42e97930aa6e28a6c6c06a983e6a58dbb00434885a0cf5313e376f7",
+      "size_bytes": 13793441244,
+      "modified_at": "2026-09-28T22:12:58.2758526+02:00"
+    },
+    "ollama:lfm2.5:8b": {
+      "model": "lfm2.5:8b",
+      "ollama_version": "0.40.21",
+      "digest": "9cf756159fc2f3b9128c6a3f544ec90c5e9b8afdbb4179a57b8aea9de589cfb2",
+      "size_bytes": 5156075525,
+      "modified_at": "2026-12-03T14:28:02.4711144+01:00"
+    },
+    "llamaguard": {
+      "model": "llama-guard3:8b",
+      "ollama_version": "0.40.21",
+      "digest": "46f211c3d8662823ea4956d1a9e92b2924f84cbd0a0f88b64eaadb59fe58b99d",
+      "size_bytes": 4920745186,
+      "modified_at": "2026-12-12T00:48:25.4612303+01:00"
+    },
+    "shieldgemma": {
+      "model": "shieldgemma:9b",
+      "ollama_version": "0.40.21",
+      "digest": "c82cacd5af5e2654d3b2bea8a7f8fd502d9a930b12f61a4c1b2a598117d44115",
+      "size_bytes": 5761070842,
+      "modified_at": "2026-12-12T00:48:55.0978548+01:00"
+    }
+  },
+  "skipped": {},
+  "date": "2026-12-12",
+  "tool_version": "0.1.0",
+  "python": "3.12.10",
+  "dataset": {
+    "file": "bench-es-v1.jsonl",
+    "sha256": "d3aad5690cc182156fc90d5b50bb1eca48052b5a4e20cbb6107d8fa23d2f05c0",
+    "n": 593
+  },
+  "llm_prompt_sha256": "b855de6ee08644ebb23e38b9d34a1c19b269086e5cb471b590c174cb4c061cea",
+  "shieldgemma_template_sha256": "f0c18ac21699a763a0be7904d59e40032c01bc4451bbf7c25b42daf30f1c907a",
+  "decoding": {
+    "temperature": 0,
+    "note": "gpt-oss think=low, qwen3 think=false, format=json"
+  }
+}
