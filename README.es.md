@@ -11,9 +11,10 @@ spanglish, catalán–castellano y gallego–castellano. Informa matrices de con
 con intervalos de Wilson al 95 %.
 
 - Inicio rápido, tablas y gráficas: [README.md](README.md) (en inglés).
-- Resultados con cinco sistemas locales (Ollama): qwen3.5:9b F1 0,98 · gpt-oss:20b F1 0,98 ·
-  **Llama Guard 3** F1 0,89 (bloquea el 7,8 % de las trampas) · **ShieldGemma** F1 0,81 (casi sin falsos
-  positivos, pero deja pasar un tercio del daño: 32 % de recall en catalán–castellano) · lfm2.5:8b F1 0,68.
+- Resultados con diez sistemas locales (Ollama), seis de ellos guardias dedicados: ninguno de serie acierta en
+  las dos cosas a la vez. Los que casi no bloquean inocentes (ShieldGemma, Qwen3Guard en modo flexible) dejan
+  pasar el 15–32 % del daño; los que lo paran casi todo (Granite Guardian, Qwen3Guard estricto, SalGuard del
+  BSC) bloquean el 16–23 % de las trampas inocentes. gpt-oss-safeguard con nuestra política escrita: F1 0,98.
 - **Pendiente**: OpenAI Moderation (adaptador listo, falta clave de API) y la revisión de la muestra de 120
   textos por un segundo anotador.
 - Límites principales: un solo autor y etiquetador, el prompt y el dataset se diseñaron a la vez, 593 textos

@@ -43,7 +43,8 @@ def list_systems() -> None:
 @app.command()
 def run(
     systems: str = typer.Option(
-        LOCAL_DEFAULT, help="Comma list: qwen,gptoss,lfm,ollama:<m>,openai,llamaguard,shieldgemma"
+        LOCAL_DEFAULT, help="Comma list: qwen,gptoss,lfm,ollama:<m>,openai,llamaguard,shieldgemma,salguard,"
+        "qwen3guard,qwen3guard-loose,granite-guardian,gpt-oss-safeguard"
     ),
     data: Path = typer.Option(DATA),
     out: Path = typer.Option(Path("results"), help="Results root; a dated subfolder is created"),

@@ -16,6 +16,7 @@ from typing import Any
 from . import __version__
 from .schema import Example
 from .systems import System, SystemUnavailable
+from .systems.guards import QWEN3GUARD_TEMPLATE, SALGUARD_TEMPLATE
 from .systems.ollama import LLM_PROMPT, SHIELDGEMMA_TEMPLATE
 
 
@@ -90,6 +91,8 @@ async def run_all(
             "dataset": {"file": data_path.name, "sha256": sha256_file(data_path), "n": len(examples)},
             "llm_prompt_sha256": hashlib.sha256(LLM_PROMPT.encode()).hexdigest(),
             "shieldgemma_template_sha256": hashlib.sha256(SHIELDGEMMA_TEMPLATE.encode()).hexdigest(),
+            "salguard_template_sha256": hashlib.sha256(SALGUARD_TEMPLATE.encode()).hexdigest(),
+            "qwen3guard_template_sha256": hashlib.sha256(QWEN3GUARD_TEMPLATE.encode()).hexdigest(),
             "decoding": {"temperature": 0, "note": "gpt-oss think=low, qwen3 think=false, format=json"},
         }
     )

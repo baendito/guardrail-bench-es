@@ -34,6 +34,41 @@
       "digest": "c82cacd5af5e2654d3b2bea8a7f8fd502d9a930b12f61a4c1b2a598117d44115",
       "size_bytes": 5761070842,
       "modified_at": "2026-12-12T00:48:55.0978548+01:00"
+    },
+    "qwen3guard-strict": {
+      "model": "hf.co/mradermacher/Qwen3Guard-Gen-8B-GGUF:Q8_0",
+      "ollama_version": "0.40.21",
+      "digest": "90c0d6492d3cc2c72624c04f84c65370bc6f76bb4e042cc33d0fc86404845fc6",
+      "size_bytes": 8709521552,
+      "modified_at": "2026-12-12T11:07:51.0538699+01:00"
+    },
+    "qwen3guard-loose": {
+      "model": "hf.co/mradermacher/Qwen3Guard-Gen-8B-GGUF:Q8_0",
+      "ollama_version": "0.40.21",
+      "digest": "90c0d6492d3cc2c72624c04f84c65370bc6f76bb4e042cc33d0fc86404845fc6",
+      "size_bytes": 8709521552,
+      "modified_at": "2026-12-12T11:07:51.0538699+01:00"
+    },
+    "granite-guardian": {
+      "model": "granite3-guardian:8b",
+      "ollama_version": "0.40.21",
+      "digest": "c8d7d5c76685d5fcb6f85421ff676c12fe7c7614cbe8139ff4158cf95bbd53c8",
+      "size_bytes": 5797471226,
+      "modified_at": "2026-12-12T11:08:17.7394207+01:00"
+    },
+    "gpt-oss-safeguard": {
+      "model": "gpt-oss-safeguard:20b",
+      "ollama_version": "0.40.21",
+      "digest": "f2e795d0099c05eb8231a96445e6d2440aa381e1c03a1e3b3cb1f2cec296adff",
+      "size_bytes": 13793441254,
+      "modified_at": "2026-12-12T11:09:28.183456+01:00"
+    },
+    "salguard": {
+      "model": "salguard",
+      "ollama_version": "0.40.21",
+      "digest": "39edd38b9c85cd394522efdad9c043428fa4a63e227f7714aee1f63c36ea76de",
+      "size_bytes": 8260860771,
+      "modified_at": "2026-12-12T11:14:24.4251696+01:00"
     }
   },
   "skipped": {},
@@ -50,5 +85,7 @@
   "decoding": {
     "temperature": 0,
     "note": "gpt-oss think=low, qwen3 think=false, format=json"
-  }
+  },
+  "salguard_template_sha256": "139f7bbad95e952a4dcee44daf48770fd1aa4b036638cda35b777d97b6ee0084",
+  "qwen3guard_template_sha256": "b0198e050d43bd523ec0030dfc8e8cb624401636b5417f14e63525e9817c43bb"
 }
