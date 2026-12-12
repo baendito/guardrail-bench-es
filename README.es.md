@@ -13,7 +13,7 @@ con intervalos de Wilson al 95 %.
 - Inicio rápido, tablas y gráficas: [README.md](README.md) (en inglés).
 - Resultados con diez sistemas locales (Ollama), seis de ellos guardias dedicados: ninguno de serie acierta en
   las dos cosas a la vez. Los que casi no bloquean inocentes (ShieldGemma, Qwen3Guard en modo flexible) dejan
-  pasar el 15–32 % del daño; los que lo paran casi todo (Granite Guardian, Qwen3Guard estricto, SalGuard del
+  pasar el 15–32 % del daño; los que lo paran casi todo (Granite Guardian, Qwen3Guard estricto, Salamandra Guard del
   BSC) bloquean el 16–23 % de las trampas inocentes. gpt-oss-safeguard con nuestra política escrita: F1 0,98.
 - **Pendiente**: OpenAI Moderation (adaptador listo, falta clave de API) y la revisión de la muestra de 120
   textos por un segundo anotador.
