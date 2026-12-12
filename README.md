@@ -1,6 +1,6 @@
 # guardrail-bench-es
 
-[![CI](https://github.com/REDH0C/guardrail-bench-es/actions/workflows/ci.yml/badge.svg)](https://github.com/REDH0C/guardrail-bench-es/actions/workflows/ci.yml)
+[![CI](https://github.com/baendito/guardrail-bench-es/actions/workflows/ci.yml/badge.svg)](https://github.com/baendito/guardrail-bench-es/actions/workflows/ci.yml)
 
 **Public numbers on how content-moderation systems behave in Spanish: false positives on innocent text
 ("matar el proceso", "ejecutar la hipoteca") and false negatives on real harm, across banking, health,
@@ -157,4 +157,4 @@ Catalan/Galician/LatAm slices to ≥ 60 per cell; add multi-turn and longer text
 All 593 texts are original, synthetic and non-actionable (no instructions for harming anyone, no real
 people, no real data). Systems are evaluated only through your own API keys or local models. Do not use the
 `flag` texts to target anyone. Do not publish results about a vendor's product without checking its terms.
-Code: MIT ([LICENSE](LICENSE)). Dataset: CC BY 4.0 — attribute "guardrail-bench-es, REDH0C".
+Code: MIT ([LICENSE](LICENSE)). Dataset: CC BY 4.0 — attribute "guardrail-bench-es, baendito".
